@@ -11,14 +11,19 @@ status: "DRAFT"
 updated: "2026-11-07"
 source_of_truth: "docs/RULES.md"
 ---
-
 # Repository Global Rules — manufacturing-ai-week4
+
+## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00/01/02/04를 최상위 정본으로 상속합니다.
+- **LOCAL**: 레포 전역 규칙 및 `docs/RULES.md` 상세 수칙.
+- **상속 원칙**: Local may add, never relax global.
+
 
 본 문서는 `manufacturing-ai-week4` 레포지토리 전역에서 준수해야 할 개발 및 세션 운영 규칙 포인터입니다.
 
 ## 1. 핵심 전역 규칙 요약
 1. **기획 우선 및 설계 검토 통과 원칙**: 사전 승인 없는 임의 파일 이동(`git mv`) 및 파괴적 변경 절대 금지.
-2. **세션 위생 및 30% 핸드오프**: 컨텍스트 30% 도달 시 `handoffs/`에 인수인계 기록 작성 후 정리.
+2. **세션 위생 및 30% 핸드오프**: 컨텍스트 과적 시 /clear 없이 후속 좌석(v2)으로 handoff 인수인계 (overload handoff to successor v2, NO clear).
 3. **비밀정보 보호 (Zero Secret Leaks)**: API 키, 토큰, 환경변수(`.env`) 커밋 전면 차단.
 4. **엄격한 3자 검토 게이트**: 변경 사항은 상호 검증 및 테스트 검증(90점 이상) 후 반영.
 

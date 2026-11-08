@@ -13,6 +13,12 @@ source_of_truth: docs/RULES.md
 ---
 # Repository Rules — manufacturing-ai-week4
 
+## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00 (단말 간 동기화/충돌 방지), Rule 01 (보고/커뮤니케이션), Rule 02 (보안/키 복사 금지), Rule 04 (실행 결과/증빙 제시)를 최상위 정본으로 상속합니다.
+- **LOCAL**: 본 문서 및 하위 레포지토리 전용 로컬 규칙.
+- **상속 원칙**: 로컬 규칙은 글로벌 정본을 구체화하거나 추가할 수 있으나, 글로벌 규칙을 완화·무효화·우회할 수 없습니다 (Local may add, never relax global).
+
+
 본 문서는 `joseki-korea/manufacturing-ai-week4` 레포지토리의 작업 수칙 및 AI 에이전트 협업 규칙을 정의합니다.
 
 ## 1. 상위 거버넌스 준수 (Canonical Rules)
@@ -33,4 +39,4 @@ source_of_truth: docs/RULES.md
 
 ## 4. 컨텍스트 과적 방지 (Context Management)
 - 단일 세션에서 과도한 컨텍스트 누적 방지.
-- 컨텍스트 사용량 30% 초과 시 재니터 세션에 의한 인수인계(Handoff) 및 세션 분할 필수.
+- 컨텍스트 사용량 30% 초과 시 세션 /clear 없이 후속 좌석(v2)으로 인수인계(Handoff) 및 작업 승계 필수 (overload handoff to successor v2, NO clear).

@@ -2,9 +2,9 @@
   "manifest_version": "1.0.0",
   "version": "1.0.0",
   "repo": "joseki-korea/manufacturing-ai-week4",
-  "updated": "2026-11-07",
+  "updated": "2026-11-08",
   "device_scope": "all",
-  "total_documents": 24,
+  "total_documents": 26,
   "documents": [
     {
       "id": "manufacturing-ai-week4/AGENTS.md",
@@ -19,7 +19,7 @@
         "worker"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/codex-role.md",
       "sha8": "5eb2eaa7"
     },
@@ -52,7 +52,7 @@
         "control"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/claude-role.md",
       "sha8": "3bd86728"
     },
@@ -69,7 +69,7 @@
         "worker"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/antigravity-role.md",
       "sha8": "dfce6efb"
     },
@@ -87,7 +87,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "44ad77d3"
+      "sha8": "ea995add"
     },
     {
       "id": "manufacturing-ai-week4/assets/README.md",
@@ -224,6 +224,40 @@
       "sha8": "7696e682"
     },
     {
+      "id": "manufacturing-ai-week4/docs/MODEL-SESSION-RULES.md",
+      "title": "Model Session Rules and Operational Governance",
+      "path": "docs/MODEL-SESSION-RULES.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "rules",
+      "tags": [
+        "rules",
+        "model-sessions",
+        "governance"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/MODEL-SESSION-RULES.md",
+      "sha8": "0582a435"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/PM.md",
+      "title": "Project Management and Coordination Guidelines",
+      "path": "docs/PM.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "roles",
+      "tags": [
+        "pm",
+        "coordination",
+        "governance"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/PM.md",
+      "sha8": "2c99fe55"
+    },
+    {
       "id": "manufacturing-ai-week4/docs/README.md",
       "title": "docs Directory Index",
       "path": "docs/README.md",
@@ -249,12 +283,13 @@
       "doc_type": "roles",
       "tags": [
         "roles",
-        "multi-agent"
+        "multi-agent",
+        "governance"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/ROLES.md",
-      "sha8": "0f205277"
+      "sha8": "de3160ad"
     },
     {
       "id": "manufacturing-ai-week4/docs/RULES.md",
@@ -270,7 +305,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "395f8601"
+      "sha8": "5d6a820b"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/README.md",
@@ -422,7 +457,7 @@
         "worker"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/codex-role.md",
       "sha8": "5eb2eaa7"
     },
@@ -455,7 +490,7 @@
         "control"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/claude-role.md",
       "sha8": "3bd86728"
     },
@@ -472,7 +507,7 @@
         "worker"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/agents/antigravity-role.md",
       "sha8": "dfce6efb"
     },
@@ -490,7 +525,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "44ad77d3"
+      "sha8": "ea995add"
     },
     {
       "id": "manufacturing-ai-week4/assets/README.md",
@@ -627,6 +662,40 @@
       "sha8": "7696e682"
     },
     {
+      "id": "manufacturing-ai-week4/docs/MODEL-SESSION-RULES.md",
+      "title": "Model Session Rules and Operational Governance",
+      "path": "docs/MODEL-SESSION-RULES.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "rules",
+      "tags": [
+        "rules",
+        "model-sessions",
+        "governance"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/MODEL-SESSION-RULES.md",
+      "sha8": "0582a435"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/PM.md",
+      "title": "Project Management and Coordination Guidelines",
+      "path": "docs/PM.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "roles",
+      "tags": [
+        "pm",
+        "coordination",
+        "governance"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/PM.md",
+      "sha8": "2c99fe55"
+    },
+    {
       "id": "manufacturing-ai-week4/docs/README.md",
       "title": "docs Directory Index",
       "path": "docs/README.md",
@@ -652,12 +721,13 @@
       "doc_type": "roles",
       "tags": [
         "roles",
-        "multi-agent"
+        "multi-agent",
+        "governance"
       ],
       "status": "DRAFT",
-      "updated": "2026-11-07",
+      "updated": "2026-11-08",
       "source_of_truth": "docs/ROLES.md",
-      "sha8": "0f205277"
+      "sha8": "de3160ad"
     },
     {
       "id": "manufacturing-ai-week4/docs/RULES.md",
@@ -673,7 +743,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "395f8601"
+      "sha8": "5d6a820b"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/README.md",
