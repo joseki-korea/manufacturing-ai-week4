@@ -14,7 +14,7 @@ source_of_truth: "docs/RULES.md"
 # Repository Global Rules — manufacturing-ai-week4
 
 ## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
-- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00/01/02/04를 최상위 정본으로 상속합니다.
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (Rule 00, Rule 01, Rule 02, Rule 04, pointer only, never copied).
 - **LOCAL**: 레포 전역 규칙 및 `docs/RULES.md` 상세 수칙.
 - **상속 원칙**: Local may add, never relax global.
 

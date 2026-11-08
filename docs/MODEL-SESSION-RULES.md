@@ -16,7 +16,7 @@ source_of_truth: "docs/MODEL-SESSION-RULES.md"
 # Model Session Rules — manufacturing-ai-week4
 
 ## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
-- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00 (단말 간 동기화/충돌 방지), Rule 01 (보고/커뮤니케이션), Rule 02 (보안/키 복사 금지), Rule 04 (실행 결과/증빙 제시)를 최상위 정본으로 상속합니다.
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (Rule 00, Rule 01, Rule 02, Rule 04, pointer only, never copied).
 - **LOCAL**: 본 문서 및 하위 레포지토리 전용 모델 세션 규칙.
 - **상속 원칙**: 로컬 규칙은 글로벌 정본을 구체화하거나 추가할 수 있으나, 글로벌 규칙을 완화·무효화·우회할 수 없습니다 (Local may add, never relax global).
 
@@ -39,10 +39,10 @@ source_of_truth: "docs/MODEL-SESSION-RULES.md"
   - `session4`: 세션 해시 4자리.
   - `model`: 모델 식별자 (`opus`, `terra`, `agy`, `haiku`).
   - `role`: 역할 식별자 (`main`, `pm`, `code`, `review`, `verify`, `lookup`).
-- **명명 예시**: `gqfk-b1fe-opus-main`, `gqfk-43d0-agy-review`, `gqfk-bbd6-terra-code`, `gqfk-71ac-haiku-verify`.
+- **명명 예시**: `gqfk-b1fe-terra-main`, `gqfk-43d0-agy-review`, `gqfk-bbd6-terra-code`, `gqfk-71ac-haiku-verify`.
 
 ## 4. 컨텍스트 과적 및 후속 세션 승계 (Context Overload & Successor Handoff — 11-08 Correction)
-- 단일 세션에서 컨텍스트 과적(소비량 증가) 도달 시 세션 `/clear` 금지 (`NO clear`).
+- 단일 세션에서 컨텍스트 40% 과적 도달 시 세션 `/clear` 금지 (`NO clear`).
 - 인수인계 기록을 `handoffs/`에 정형화하여 작성하고 후속 좌석(`successor seat v2, v3...`)으로 작업 승계 (`overload handoff to successor v2`).
 
 ## 5. 좌석 운영 원칙 (Seat Operating Policy)

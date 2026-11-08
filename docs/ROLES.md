@@ -18,7 +18,7 @@ source_of_truth: "docs/ROLES.md"
 본 문서는 `manufacturing-ai-week4` 프로젝트를 수행하는 멀티에이전트 협업 체계의 역할과 모델 배치를 정의합니다 (11-08 CEO 개정 규칙 반영).
 
 ## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
-- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00/01/02/04 상속.
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (Rule 00, Rule 01, Rule 02, Rule 04, pointer only, never copied).
 - **LOCAL**: 본 레포지토리 운영 역할 정의.
 - **상속 원칙**: Local may add, never relax global.
 
@@ -40,5 +40,5 @@ source_of_truth: "docs/ROLES.md"
 
 ## 4. 세션 명명 규칙 및 컨텍스트 인수인계 (Session Naming & Handoff Policy)
 - **세션 명명**: `device4-session4-model-role` (하이픈 구분, 괄호 없음).
-  - 예시: `gqfk-b1fe-opus-main`, `gqfk-43d0-agy-review`, `gqfk-bbd6-terra-code`, `gqfk-71ac-haiku-verify`.
-- **컨텍스트 과적 방지**: 컨텍스트 과적 도달 시 세션 `/clear` 절대 금지 (`NO clear`). 후속 좌석(`successor seat v2, v3...`)으로 인수인계 기록 작성 후 승계 (`overload handoff to successor v2`).
+  - 예시: `gqfk-b1fe-terra-main`, `gqfk-43d0-agy-review`, `gqfk-bbd6-terra-code`, `gqfk-71ac-haiku-verify`.
+- **컨텍스트 과적 방지**: 컨텍스트 40% 과적 도달 시 세션 `/clear` 절대 금지 (`NO clear`). 후속 좌석(`successor seat v2, v3...`)으로 인수인계 기록 작성 후 승계 (`overload handoff to successor v2`).

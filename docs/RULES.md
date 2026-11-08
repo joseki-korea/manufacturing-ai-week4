@@ -14,7 +14,7 @@ source_of_truth: docs/RULES.md
 # Repository Rules — manufacturing-ai-week4
 
 ## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
-- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00 (단말 간 동기화/충돌 방지), Rule 01 (보고/커뮤니케이션), Rule 02 (보안/키 복사 금지), Rule 04 (실행 결과/증빙 제시)를 최상위 정본으로 상속합니다.
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (Rule 00, Rule 01, Rule 02, Rule 04, pointer only, never copied).
 - **LOCAL**: 본 문서 및 하위 레포지토리 전용 로컬 규칙.
 - **상속 원칙**: 로컬 규칙은 글로벌 정본을 구체화하거나 추가할 수 있으나, 글로벌 규칙을 완화·무효화·우회할 수 없습니다 (Local may add, never relax global).
 

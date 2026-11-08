@@ -16,7 +16,7 @@ source_of_truth: "docs/PM.md"
 # Project Management Guidelines — manufacturing-ai-week4
 
 ## 0. 규칙 상속 체계 (Rule Inheritance: Global → Local)
-- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (정본, pointer only, never copied) 및 Rule 00, Rule 01, Rule 02, Rule 04를 최상위 정본으로 상속합니다.
+- **GLOBAL**: `solucionemos-vault/rules/INDEX.md` (Rule 00, Rule 01, Rule 02, Rule 04, pointer only, never copied).
 - **LOCAL**: 본 프로젝트 매니지먼트 가이드라인.
 - **상속 원칙**: Local may add, never relax global.
 

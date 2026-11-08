@@ -4,7 +4,7 @@
   "repo": "joseki-korea/manufacturing-ai-week4",
   "updated": "2026-11-08",
   "device_scope": "all",
-  "total_documents": 26,
+  "total_documents": 38,
   "documents": [
     {
       "id": "manufacturing-ai-week4/AGENTS.md",
@@ -21,7 +21,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/codex-role.md",
-      "sha8": "5eb2eaa7"
+      "sha8": "6f03fc7a"
     },
     {
       "id": "manufacturing-ai-week4/ARCHITECTURE.md",
@@ -37,7 +37,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/ARCHITECTURE.md",
-      "sha8": "14f27c43"
+      "sha8": "dd4050fa"
     },
     {
       "id": "manufacturing-ai-week4/CLAUDE.md",
@@ -54,7 +54,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/claude-role.md",
-      "sha8": "3bd86728"
+      "sha8": "7cafde1b"
     },
     {
       "id": "manufacturing-ai-week4/GEMINI.md",
@@ -71,7 +71,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/antigravity-role.md",
-      "sha8": "dfce6efb"
+      "sha8": "50c080da"
     },
     {
       "id": "manufacturing-ai-week4/RULES.md",
@@ -87,7 +87,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "ea995add"
+      "sha8": "f67e3082"
     },
     {
       "id": "manufacturing-ai-week4/assets/README.md",
@@ -204,24 +204,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/ARCHITECTURE.md",
-      "sha8": "7de1036b"
-    },
-    {
-      "id": "manufacturing-ai-week4/docs/ASSET-MAP.md",
-      "title": "Asset Mapping and Semantic Migration Plan",
-      "path": "docs/ASSET-MAP.md",
-      "repo": "joseki-korea/manufacturing-ai-week4",
-      "device_scope": "all",
-      "doc_type": "architecture",
-      "tags": [
-        "architecture",
-        "assets",
-        "semantic-reorg"
-      ],
-      "status": "DRAFT",
-      "updated": "2026-11-07",
-      "source_of_truth": "docs/ASSET-MAP.md",
-      "sha8": "7696e682"
+      "sha8": "4d857b1d"
     },
     {
       "id": "manufacturing-ai-week4/docs/MODEL-SESSION-RULES.md",
@@ -238,7 +221,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/MODEL-SESSION-RULES.md",
-      "sha8": "0582a435"
+      "sha8": "93579ef7"
     },
     {
       "id": "manufacturing-ai-week4/docs/PM.md",
@@ -255,7 +238,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/PM.md",
-      "sha8": "2c99fe55"
+      "sha8": "bf495cee"
     },
     {
       "id": "manufacturing-ai-week4/docs/README.md",
@@ -289,7 +272,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/ROLES.md",
-      "sha8": "de3160ad"
+      "sha8": "c1e682fc"
     },
     {
       "id": "manufacturing-ai-week4/docs/RULES.md",
@@ -305,7 +288,23 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "5d6a820b"
+      "sha8": "ee6e1d96"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/HOOKS.md",
+      "title": "훅 목록(실측)",
+      "path": "docs/agents/HOOKS.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "hooks"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/HOOKS.md",
+      "sha8": "c9ca57d5"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/README.md",
@@ -323,6 +322,40 @@
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/README.md",
       "sha8": "2d60da0c"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/ROLE-janitor.md",
+      "title": "정리 담당(janitor) 역할",
+      "path": "docs/agents/ROLE-janitor.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "janitor",
+        "cleanup"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/ROLE-janitor.md",
+      "sha8": "2cccf460"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/ROLE-watchdog.md",
+      "title": "감시 담당(watchdog) 역할",
+      "path": "docs/agents/ROLE-watchdog.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "watchdog",
+        "monitor"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/ROLE-watchdog.md",
+      "sha8": "f2cd5922"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/antigravity-role.md",
@@ -425,6 +458,167 @@
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/codex-rules.md",
       "sha8": "820178cd"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/handoffs/README.md",
+      "title": "멀티에이전트 핸드오프 규칙",
+      "path": "docs/agents/handoffs/README.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "handoff"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/handoffs/README.md",
+      "sha8": "e2d44961"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/handoffs/TEMPLATE.md",
+      "title": "핸드오프 양식",
+      "path": "docs/agents/handoffs/TEMPLATE.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "handoff",
+        "template"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/handoffs/TEMPLATE.md",
+      "sha8": "df068e13"
+    },
+    {
+      "id": "manufacturing-ai-week4/concepts/classification",
+      "title": "분류 활성화와 손실",
+      "path": "docs/wiki/pages/concepts/classification.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "concepts"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/concepts/classification.md",
+      "sha8": "7eb07e9e"
+    },
+    {
+      "id": "manufacturing-ai-week4/faq",
+      "title": "자주 묻는 질문",
+      "path": "docs/wiki/pages/faq.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "faq"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/faq.md",
+      "sha8": "44c99c9f"
+    },
+    {
+      "id": "manufacturing-ai-week4/howto/notebook-check",
+      "title": "노트북 JSON 확인",
+      "path": "docs/wiki/pages/howto/notebook-check.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "howto"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/howto/notebook-check.md",
+      "sha8": "7431acab"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/challenging-problems",
+      "title": "지도학습 도전과제",
+      "path": "docs/wiki/pages/modules/challenging-problems.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/challenging-problems.md",
+      "sha8": "d52671b4"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/classification",
+      "title": "분류 실습",
+      "path": "docs/wiki/pages/modules/classification.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/classification.md",
+      "sha8": "92c92b8b"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/regression",
+      "title": "회귀 실습",
+      "path": "docs/wiki/pages/modules/regression.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/regression.md",
+      "sha8": "cf16b220"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/techniques",
+      "title": "도전과제 대응 기법",
+      "path": "docs/wiki/pages/modules/techniques.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/techniques.md",
+      "sha8": "e9241bc8"
+    },
+    {
+      "id": "manufacturing-ai-week4/overview",
+      "title": "제조 AI 실습 개요",
+      "path": "docs/wiki/pages/overview.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "overview"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/overview.md",
+      "sha8": "91417288"
     },
     {
       "id": "manufacturing-ai-week4/handoffs/README.md",
@@ -459,7 +653,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/codex-role.md",
-      "sha8": "5eb2eaa7"
+      "sha8": "6f03fc7a"
     },
     {
       "id": "manufacturing-ai-week4/ARCHITECTURE.md",
@@ -475,7 +669,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/ARCHITECTURE.md",
-      "sha8": "14f27c43"
+      "sha8": "dd4050fa"
     },
     {
       "id": "manufacturing-ai-week4/CLAUDE.md",
@@ -492,7 +686,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/claude-role.md",
-      "sha8": "3bd86728"
+      "sha8": "7cafde1b"
     },
     {
       "id": "manufacturing-ai-week4/GEMINI.md",
@@ -509,7 +703,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/agents/antigravity-role.md",
-      "sha8": "dfce6efb"
+      "sha8": "50c080da"
     },
     {
       "id": "manufacturing-ai-week4/RULES.md",
@@ -525,7 +719,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "ea995add"
+      "sha8": "f67e3082"
     },
     {
       "id": "manufacturing-ai-week4/assets/README.md",
@@ -642,24 +836,7 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/ARCHITECTURE.md",
-      "sha8": "7de1036b"
-    },
-    {
-      "id": "manufacturing-ai-week4/docs/ASSET-MAP.md",
-      "title": "Asset Mapping and Semantic Migration Plan",
-      "path": "docs/ASSET-MAP.md",
-      "repo": "joseki-korea/manufacturing-ai-week4",
-      "device_scope": "all",
-      "doc_type": "architecture",
-      "tags": [
-        "architecture",
-        "assets",
-        "semantic-reorg"
-      ],
-      "status": "DRAFT",
-      "updated": "2026-11-07",
-      "source_of_truth": "docs/ASSET-MAP.md",
-      "sha8": "7696e682"
+      "sha8": "4d857b1d"
     },
     {
       "id": "manufacturing-ai-week4/docs/MODEL-SESSION-RULES.md",
@@ -676,7 +853,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/MODEL-SESSION-RULES.md",
-      "sha8": "0582a435"
+      "sha8": "93579ef7"
     },
     {
       "id": "manufacturing-ai-week4/docs/PM.md",
@@ -693,7 +870,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/PM.md",
-      "sha8": "2c99fe55"
+      "sha8": "bf495cee"
     },
     {
       "id": "manufacturing-ai-week4/docs/README.md",
@@ -727,7 +904,7 @@
       "status": "DRAFT",
       "updated": "2026-11-08",
       "source_of_truth": "docs/ROLES.md",
-      "sha8": "de3160ad"
+      "sha8": "c1e682fc"
     },
     {
       "id": "manufacturing-ai-week4/docs/RULES.md",
@@ -743,7 +920,23 @@
       "status": "DRAFT",
       "updated": "2026-11-07",
       "source_of_truth": "docs/RULES.md",
-      "sha8": "5d6a820b"
+      "sha8": "ee6e1d96"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/HOOKS.md",
+      "title": "훅 목록(실측)",
+      "path": "docs/agents/HOOKS.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "hooks"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/HOOKS.md",
+      "sha8": "c9ca57d5"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/README.md",
@@ -761,6 +954,40 @@
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/README.md",
       "sha8": "2d60da0c"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/ROLE-janitor.md",
+      "title": "정리 담당(janitor) 역할",
+      "path": "docs/agents/ROLE-janitor.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "janitor",
+        "cleanup"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/ROLE-janitor.md",
+      "sha8": "2cccf460"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/ROLE-watchdog.md",
+      "title": "감시 담당(watchdog) 역할",
+      "path": "docs/agents/ROLE-watchdog.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "watchdog",
+        "monitor"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/ROLE-watchdog.md",
+      "sha8": "f2cd5922"
     },
     {
       "id": "manufacturing-ai-week4/docs/agents/antigravity-role.md",
@@ -863,6 +1090,167 @@
       "updated": "2026-11-07",
       "source_of_truth": "docs/agents/codex-rules.md",
       "sha8": "820178cd"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/handoffs/README.md",
+      "title": "멀티에이전트 핸드오프 규칙",
+      "path": "docs/agents/handoffs/README.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "handoff"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/handoffs/README.md",
+      "sha8": "e2d44961"
+    },
+    {
+      "id": "manufacturing-ai-week4/docs/agents/handoffs/TEMPLATE.md",
+      "title": "핸드오프 양식",
+      "path": "docs/agents/handoffs/TEMPLATE.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "agent",
+        "handoff",
+        "template"
+      ],
+      "status": "DRAFT",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/agents/handoffs/TEMPLATE.md",
+      "sha8": "df068e13"
+    },
+    {
+      "id": "manufacturing-ai-week4/concepts/classification",
+      "title": "분류 활성화와 손실",
+      "path": "docs/wiki/pages/concepts/classification.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "concepts"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/concepts/classification.md",
+      "sha8": "7eb07e9e"
+    },
+    {
+      "id": "manufacturing-ai-week4/faq",
+      "title": "자주 묻는 질문",
+      "path": "docs/wiki/pages/faq.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "faq"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/faq.md",
+      "sha8": "44c99c9f"
+    },
+    {
+      "id": "manufacturing-ai-week4/howto/notebook-check",
+      "title": "노트북 JSON 확인",
+      "path": "docs/wiki/pages/howto/notebook-check.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "howto"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/howto/notebook-check.md",
+      "sha8": "7431acab"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/challenging-problems",
+      "title": "지도학습 도전과제",
+      "path": "docs/wiki/pages/modules/challenging-problems.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/challenging-problems.md",
+      "sha8": "d52671b4"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/classification",
+      "title": "분류 실습",
+      "path": "docs/wiki/pages/modules/classification.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/classification.md",
+      "sha8": "92c92b8b"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/regression",
+      "title": "회귀 실습",
+      "path": "docs/wiki/pages/modules/regression.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/regression.md",
+      "sha8": "cf16b220"
+    },
+    {
+      "id": "manufacturing-ai-week4/modules/techniques",
+      "title": "도전과제 대응 기법",
+      "path": "docs/wiki/pages/modules/techniques.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "modules"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/modules/techniques.md",
+      "sha8": "e9241bc8"
+    },
+    {
+      "id": "manufacturing-ai-week4/overview",
+      "title": "제조 AI 실습 개요",
+      "path": "docs/wiki/pages/overview.md",
+      "repo": "joseki-korea/manufacturing-ai-week4",
+      "device_scope": "all",
+      "doc_type": "documentation",
+      "tags": [
+        "wiki",
+        "overview"
+      ],
+      "status": "draft",
+      "updated": "2026-11-08",
+      "source_of_truth": "docs/wiki/pages/overview.md",
+      "sha8": "91417288"
     },
     {
       "id": "manufacturing-ai-week4/handoffs/README.md",
